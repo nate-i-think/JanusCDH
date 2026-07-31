@@ -2133,7 +2133,7 @@
 	)
 	(text "Add EPS connector"
 		(exclude_from_sim no)
-		(at 177.8 134.874 0)
+		(at 194.056 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
